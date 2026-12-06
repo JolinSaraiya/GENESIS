@@ -1,5 +1,14 @@
 [
   {
+    "timestamp": "2026-12-06T23:45:40Z",
+    "event": "GROUND_TRUTH_VERIFICATION",
+    "entity": "Kora Threads (D2C Handloom Brand)",
+    "city": "Pune",
+    "return_window_days": 10,
+    "sha256": "6b4fc50e1792e5c81ae2e2bc4fbe8570eb124c01b8dc944d46d1412e5a9fadd4",
+    "status": "VERIFIED_COMPLIANT"
+  },
+  {
     "timestamp": "2026-12-06T14:54:10Z",
     "event": "GROUND_TRUTH_VERIFICATION",
     "entity": "Kora Threads (D2C Handloom Brand)",
@@ -168,15 +177,6 @@
     "city": "Pune",
     "return_window_days": 10,
     "sha256": "c9cea3fad3fa7a0ebe0b144b7f99454594d7dbe1169e26857828e448ad54d257",
-    "status": "VERIFIED_COMPLIANT"
-  },
-  {
-    "timestamp": "2026-11-27T01:18:14Z",
-    "event": "GROUND_TRUTH_VERIFICATION",
-    "entity": "Kora Threads (D2C Handloom Brand)",
-    "city": "Pune",
-    "return_window_days": 10,
-    "sha256": "44a9ae438fb6f8ce5925dbd8d16818bad4aa3c08df960854b0caf0c43f143282",
     "status": "VERIFIED_COMPLIANT"
   }
 ]
